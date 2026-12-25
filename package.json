@@ -1,0 +1,16 @@
+{
+  "name": "markdown-badges",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Search, copy and combine brand badges for GitHub READMEs",
+  "author": "Tanmay Sood (https://github.com/Tanmaysood1211)",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test",
+    "check": "npm test && npm run build && git diff --exit-code"
+  },
+  "devDependencies": { "simple-icons": "16.41.0" }
+}

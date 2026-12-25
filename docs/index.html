@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Badges by Tanmay Sood</title>
+<meta name="description" content="Search thousands of brand badges by name or colour and copy them into your GitHub README.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect y='4' width='7' height='8' fill='%231c2466'/%3E%3Crect x='7' y='4' width='9' height='8' fill='%23e0368c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="spectrum">
+    <canvas id="strip" aria-hidden="true"></canvas>
+    <input id="hue" type="range" min="0" value="0" aria-label="Find badges by colour">
+  </div>
+  <div class="wrap intro">
+    <h1>Markdown badges</h1>
+    <p>Search by name, or drag along the colours above. Click a badge to copy it for your README.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <form class="tools" id="tools" role="search">
+    <label class="search">
+      <span class="sr">Search badges</span>
+      <input id="q" type="search" placeholder="Search, e.g. react" autocomplete="off" spellcheck="false">
+    </label>
+    <label>Group <select id="group"><option value="">All badges</option></select></label>
+    <label>Style <select id="style"></select></label>
+    <label>Copy as
+      <select id="format">
+        <option value="md">Markdown</option>
+        <option value="html">HTML</option>
+        <option value="url">Image URL</option>
+      </select>
+    </label>
+  </form>
+
+  <div class="status">
+    <p id="count" aria-live="polite">Loading badges…</p>
+    <button id="reset" type="button" hidden>Clear filters</button>
+  </div>
+
+  <ul id="list"></ul>
+  <button id="more" type="button" hidden>Show more badges</button>
+  <noscript>The badge finder needs JavaScript. You can browse every badge in the README on GitHub.</noscript>
+</main>
+
+<footer class="wrap">
+  <p>Made by <a href="https://github.com/Tanmaysood1211">Tanmay Sood</a>. <a href="https://github.com/Tanmaysood1211/markdown-badges">Code on GitHub</a>, MIT License.</p>
+  <p>Icon data from Simple Icons, images by Shields.io. Brand names and logos belong to their owners.</p>
+</footer>
+
+<section class="tray" id="tray" aria-label="Your set" hidden>
+  <div class="wrap">
+    <div id="picked"></div>
+    <button id="copyset" type="button">Copy set</button>
+    <button id="clearset" type="button" class="plain">Clear set</button>
+  </div>
+</section>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

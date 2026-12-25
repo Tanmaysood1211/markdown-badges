@@ -1,0 +1,60 @@
+# J
+
+54 badges. Back to the [README](../README.md) or jump to [0-9](0-9.md) [A](A.md) [B](B.md) [C](C.md) [D](D.md) [E](E.md) [F](F.md) [G](G.md) [H](H.md) [I](I.md) [J](J.md) [K](K.md) [L](L.md) [M](M.md) [N](N.md) [O](O.md) [P](P.md) [Q](Q.md) [R](R.md) [S](S.md) [T](T.md) [U](U.md) [V](V.md) [W](W.md) [X](X.md) [Y](Y.md) [Z](Z.md)
+
+| Badge | Markdown |
+| :-- | :-- |
+| ![Jabber](https://img.shields.io/badge/Jabber-CC0000?style=for-the-badge&logo=jabber&logoColor=white) | `![Jabber](https://img.shields.io/badge/Jabber-CC0000?style=for-the-badge&logo=jabber&logoColor=white)` |
+| ![Jaeger](https://img.shields.io/badge/Jaeger-66CFE3?style=for-the-badge&logo=jaeger&logoColor=black) | `![Jaeger](https://img.shields.io/badge/Jaeger-66CFE3?style=for-the-badge&logo=jaeger&logoColor=black)` |
+| ![Jameson](https://img.shields.io/badge/Jameson-004027?style=for-the-badge&logo=jameson&logoColor=white) | `![Jameson](https://img.shields.io/badge/Jameson-004027?style=for-the-badge&logo=jameson&logoColor=white)` |
+| ![Jamstack](https://img.shields.io/badge/Jamstack-F0047F?style=for-the-badge&logo=jamstack&logoColor=white) | `![Jamstack](https://img.shields.io/badge/Jamstack-F0047F?style=for-the-badge&logo=jamstack&logoColor=white)` |
+| ![Japan Airlines](https://img.shields.io/badge/Japan%20Airlines-C00000?style=for-the-badge&logo=japanairlines&logoColor=white) | `![Japan Airlines](https://img.shields.io/badge/Japan%20Airlines-C00000?style=for-the-badge&logo=japanairlines&logoColor=white)` |
+| ![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white) | `![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)` |
+| ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge) | `![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge)` |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | `![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)` |
+| ![JBL](https://img.shields.io/badge/JBL-FF3300?style=for-the-badge&logo=jbl&logoColor=white) | `![JBL](https://img.shields.io/badge/JBL-FF3300?style=for-the-badge&logo=jbl&logoColor=white)` |
+| ![JCB](https://img.shields.io/badge/JCB-0B4EA2?style=for-the-badge&logo=jcb&logoColor=white) | `![JCB](https://img.shields.io/badge/JCB-0B4EA2?style=for-the-badge&logo=jcb&logoColor=white)` |
+| ![JDoodle](https://img.shields.io/badge/JDoodle-FD5200?style=for-the-badge&logo=jdoodle&logoColor=white) | `![JDoodle](https://img.shields.io/badge/JDoodle-FD5200?style=for-the-badge&logo=jdoodle&logoColor=white)` |
+| ![Jeep](https://img.shields.io/badge/Jeep-000000?style=for-the-badge&logo=jeep&logoColor=white) | `![Jeep](https://img.shields.io/badge/Jeep-000000?style=for-the-badge&logo=jeep&logoColor=white)` |
+| ![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white) | `![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white)` |
+| ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white) | `![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white)` |
+| ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) | `![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)` |
+| ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white) | `![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)` |
+| ![JET](https://img.shields.io/badge/JET-FBBA00?style=for-the-badge&logo=jet&logoColor=black) | `![JET](https://img.shields.io/badge/JET-FBBA00?style=for-the-badge&logo=jet&logoColor=black)` |
+| ![JetBlue](https://img.shields.io/badge/JetBlue-001E59?style=for-the-badge&logo=jetblue&logoColor=white) | `![JetBlue](https://img.shields.io/badge/JetBlue-001E59?style=for-the-badge&logo=jetblue&logoColor=white)` |
+| ![JetBrains](https://img.shields.io/badge/JetBrains-000000?style=for-the-badge&logo=jetbrains&logoColor=white) | `![JetBrains](https://img.shields.io/badge/JetBrains-000000?style=for-the-badge&logo=jetbrains&logoColor=white)` |
+| ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) | `![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)` |
+| ![JFrog](https://img.shields.io/badge/JFrog-40BE46?style=for-the-badge&logo=jfrog&logoColor=white) | `![JFrog](https://img.shields.io/badge/JFrog-40BE46?style=for-the-badge&logo=jfrog&logoColor=white)` |
+| ![JFrog Pipelines](https://img.shields.io/badge/JFrog%20Pipelines-40BE46?style=for-the-badge&logo=jfrogpipelines&logoColor=white) | `![JFrog Pipelines](https://img.shields.io/badge/JFrog%20Pipelines-40BE46?style=for-the-badge&logo=jfrogpipelines&logoColor=white)` |
+| ![JHipster](https://img.shields.io/badge/JHipster-3E8ACC?style=for-the-badge&logo=jhipster&logoColor=white) | `![JHipster](https://img.shields.io/badge/JHipster-3E8ACC?style=for-the-badge&logo=jhipster&logoColor=white)` |
+| ![Jinja](https://img.shields.io/badge/Jinja-7E0C1B?style=for-the-badge&logo=jinja&logoColor=white) | `![Jinja](https://img.shields.io/badge/Jinja-7E0C1B?style=for-the-badge&logo=jinja&logoColor=white)` |
+| ![Jio](https://img.shields.io/badge/Jio-0A2885?style=for-the-badge&logo=jio&logoColor=white) | `![Jio](https://img.shields.io/badge/Jio-0A2885?style=for-the-badge&logo=jio&logoColor=white)` |
+| ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) | `![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)` |
+| ![Jira Software](https://img.shields.io/badge/Jira%20Software-0052CC?style=for-the-badge&logo=jirasoftware&logoColor=white) | `![Jira Software](https://img.shields.io/badge/Jira%20Software-0052CC?style=for-the-badge&logo=jirasoftware&logoColor=white)` |
+| ![JitPack](https://img.shields.io/badge/JitPack-000000?style=for-the-badge&logo=jitpack&logoColor=white) | `![JitPack](https://img.shields.io/badge/JitPack-000000?style=for-the-badge&logo=jitpack&logoColor=white)` |
+| ![Jitsi](https://img.shields.io/badge/Jitsi-97979A?style=for-the-badge&logo=jitsi&logoColor=white) | `![Jitsi](https://img.shields.io/badge/Jitsi-97979A?style=for-the-badge&logo=jitsi&logoColor=white)` |
+| ![John Deere](https://img.shields.io/badge/John%20Deere-367C2B?style=for-the-badge&logo=johndeere&logoColor=white) | `![John Deere](https://img.shields.io/badge/John%20Deere-367C2B?style=for-the-badge&logo=johndeere&logoColor=white)` |
+| ![Joomla](https://img.shields.io/badge/Joomla-5091CD?style=for-the-badge&logo=joomla&logoColor=white) | `![Joomla](https://img.shields.io/badge/Joomla-5091CD?style=for-the-badge&logo=joomla&logoColor=white)` |
+| ![Joplin](https://img.shields.io/badge/Joplin-1071D3?style=for-the-badge&logo=joplin&logoColor=white) | `![Joplin](https://img.shields.io/badge/Joplin-1071D3?style=for-the-badge&logo=joplin&logoColor=white)` |
+| ![Jordan](https://img.shields.io/badge/Jordan-000000?style=for-the-badge&logo=jordan&logoColor=white) | `![Jordan](https://img.shields.io/badge/Jordan-000000?style=for-the-badge&logo=jordan&logoColor=white)` |
+| ![JOUAV](https://img.shields.io/badge/JOUAV-E1B133?style=for-the-badge&logo=jouav&logoColor=black) | `![JOUAV](https://img.shields.io/badge/JOUAV-E1B133?style=for-the-badge&logo=jouav&logoColor=black)` |
+| ![Jovian](https://img.shields.io/badge/Jovian-0D61FF?style=for-the-badge&logo=jovian&logoColor=white) | `![Jovian](https://img.shields.io/badge/Jovian-0D61FF?style=for-the-badge&logo=jovian&logoColor=white)` |
+| ![JPEG](https://img.shields.io/badge/JPEG-8A8A8A?style=for-the-badge&logo=jpeg&logoColor=white) | `![JPEG](https://img.shields.io/badge/JPEG-8A8A8A?style=for-the-badge&logo=jpeg&logoColor=white)` |
+| ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white) | `![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)` |
+| ![JR Group](https://img.shields.io/badge/JR%20Group-44AF35?style=for-the-badge&logo=jrgroup&logoColor=white) | `![JR Group](https://img.shields.io/badge/JR%20Group-44AF35?style=for-the-badge&logo=jrgroup&logoColor=white)` |
+| ![jsDelivr](https://img.shields.io/badge/jsDelivr-E84D3D?style=for-the-badge&logo=jsdelivr&logoColor=white) | `![jsDelivr](https://img.shields.io/badge/jsDelivr-E84D3D?style=for-the-badge&logo=jsdelivr&logoColor=white)` |
+| ![JSFiddle](https://img.shields.io/badge/JSFiddle-0084FF?style=for-the-badge&logo=jsfiddle&logoColor=white) | `![JSFiddle](https://img.shields.io/badge/JSFiddle-0084FF?style=for-the-badge&logo=jsfiddle&logoColor=white)` |
+| ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white) | `![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)` |
+| ![JSON Web Tokens](https://img.shields.io/badge/JSON%20Web%20Tokens-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white) | `![JSON Web Tokens](https://img.shields.io/badge/JSON%20Web%20Tokens-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)` |
+| ![JSR](https://img.shields.io/badge/JSR-F7DF1E?style=for-the-badge&logo=jsr&logoColor=black) | `![JSR](https://img.shields.io/badge/JSR-F7DF1E?style=for-the-badge&logo=jsr&logoColor=black)` |
+| ![JSS](https://img.shields.io/badge/JSS-F7DF1E?style=for-the-badge&logo=jss&logoColor=black) | `![JSS](https://img.shields.io/badge/JSS-F7DF1E?style=for-the-badge&logo=jss&logoColor=black)` |
+| ![JUCE](https://img.shields.io/badge/JUCE-8DC63F?style=for-the-badge&logo=juce&logoColor=white) | `![JUCE](https://img.shields.io/badge/JUCE-8DC63F?style=for-the-badge&logo=juce&logoColor=white)` |
+| ![Juejin](https://img.shields.io/badge/Juejin-007FFF?style=for-the-badge&logo=juejin&logoColor=white) | `![Juejin](https://img.shields.io/badge/Juejin-007FFF?style=for-the-badge&logo=juejin&logoColor=white)` |
+| ![JUKE](https://img.shields.io/badge/JUKE-6CD74A?style=for-the-badge&logo=juke&logoColor=white) | `![JUKE](https://img.shields.io/badge/JUKE-6CD74A?style=for-the-badge&logo=juke&logoColor=white)` |
+| ![Julia](https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white) | `![Julia](https://img.shields.io/badge/Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white)` |
+| ![Juniper Networks](https://img.shields.io/badge/Juniper%20Networks-84B135?style=for-the-badge&logo=junipernetworks&logoColor=white) | `![Juniper Networks](https://img.shields.io/badge/Juniper%20Networks-84B135?style=for-the-badge&logo=junipernetworks&logoColor=white)` |
+| ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white) | `![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)` |
+| ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) | `![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)` |
+| ![Just](https://img.shields.io/badge/Just-000000?style=for-the-badge&logo=just&logoColor=white) | `![Just](https://img.shields.io/badge/Just-000000?style=for-the-badge&logo=just&logoColor=white)` |
+| ![Just Eat](https://img.shields.io/badge/Just%20Eat-FF8000?style=for-the-badge&logo=justeat&logoColor=white) | `![Just Eat](https://img.shields.io/badge/Just%20Eat-FF8000?style=for-the-badge&logo=justeat&logoColor=white)` |
+| ![JustGiving](https://img.shields.io/badge/JustGiving-AD29B6?style=for-the-badge&logo=justgiving&logoColor=white) | `![JustGiving](https://img.shields.io/badge/JustGiving-AD29B6?style=for-the-badge&logo=justgiving&logoColor=white)` |

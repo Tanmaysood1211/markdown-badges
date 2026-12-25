@@ -1,0 +1,20 @@
+{
+  "Languages": "javascript typescript python openjdk c cplusplus go rust php ruby swift kotlin dart r julia scala haskell elixir erlang clojure lua perl zig ocaml fortran solidity gnubash html5 css sass webassembly latex markdown assemblyscript nim crystal",
+  "Frontend": "react nextdotjs vuedotjs nuxt angular svelte astro remix solid preact qwik gatsby lit alpinedotjs htmx jquery redux reactquery reactrouter tailwindcss bootstrap mui antdesign chakraui shadcnui radixui daisyui framer greensock threedotjs d3 chartdotjs storybook",
+  "Backend and APIs": "nodedotjs express fastify nestjs hono deno bun django flask fastapi laravel symfony rubyonrails springboot spring dotnet gin phoenixframework graphql apollographql trpc socketdotio swagger openapiinitiative jsonwebtokens auth0 clerk okta nginx apache rabbitmq apachekafka",
+  "Databases": "postgresql mysql mongodb redis sqlite mariadb supabase firebase prisma drizzle typeorm sequelize elasticsearch neo4j apachecassandra cockroachlabs influxdb planetscale turso duckdb clickhouse snowflake appwrite pocketbase",
+  "AI and data science": "ollama claude anthropic googlegemini huggingface langchain pytorch tensorflow keras scikitlearn numpy pandas scipy opencv jupyter googlecolab kaggle anaconda mlflow streamlit gradio plotly mistralai perplexity nvidia replicate",
+  "Mobile and desktop apps": "android ios flutter expo ionic capacitor electron tauri androidstudio xcode jetpackcompose appstore googleplay fdroid",
+  "Cloud and hosting": "vercel netlify cloudflare googlecloud digitalocean hostinger render railway flydotio akamai hetzner ovh vultr githubpages cloudflarepages cloudflareworkers cloudinary",
+  "DevOps and version control": "git github gitlab bitbucket docker podman kubernetes helm terraform ansible pulumi githubactions jenkins circleci argo prometheus grafana sentry datadog newrelic vagrant",
+  "Build and package tools": "vite webpack rollupdotjs esbuild babel turborepo nx npm pnpm yarn pypi poetry uv gradle apachemaven cmake homebrew eslint prettier biome",
+  "Testing": "jest vitest cypress testinglibrary mocha selenium puppeteer pytest junit5 postman insomnia k6 codecov sonarqubeserver",
+  "Editors and terminals": "cursor neovim vim intellijidea pycharm webstorm phpstorm sublimetext zedindustries gnuemacs eclipseide replit codesandbox stackblitz tmux warp alacritty zsh",
+  "Systems and hardware": "linux ubuntu debian archlinux fedora kalilinux linuxmint redhat apple macos raspberrypi arduino espressif intel amd arm",
+  "Design and media": "figma sketch penpot blender gimp inkscape krita unity unrealengine godotengine davinciresolve obsstudio audacity dribbble behance unsplash pexels miro",
+  "Social and contact": "instagram x youtube facebook threads whatsapp telegram discord reddit tiktok snapchat pinterest twitch mastodon bluesky signal gmail medium devdotto hashnode substack linktree stackoverflow",
+  "Learning and coding practice": "leetcode hackerrank geeksforgeeks codeforces codechef hackerearth freecodecamp coursera udemy udacity edx khanacademy codecademy theodinproject w3schools googlescholar",
+  "Work and notes": "notion obsidian trello jira confluence asana clickup linear todoist airtable googledocs googlesheets googledrive googlecalendar zoom googlemeet calendly n8n zapier",
+  "Shops and payments": "shopify woocommerce wordpress wix webflow stripe razorpay paypal phonepe googlepay paytm applepay visa mastercard etsy",
+  "Support my work": "buymeacoffee kofi patreon githubsponsors opencollective liberapay gumroad"
+}

@@ -1,0 +1,17 @@
+[
+  { "title": "Adobe", "hex": "FF0000", "group": "Design and media" },
+  { "title": "Amazon", "hex": "FF9900", "group": "Shops and payments" },
+  { "title": "AWS", "hex": "232F3E", "group": "Cloud and hosting" },
+  { "title": "Azure", "hex": "0078D4", "group": "Cloud and hosting" },
+  { "title": "Canva", "hex": "00C4CC", "group": "Design and media" },
+  { "title": "C#", "hex": "512BD4", "group": "Languages" },
+  { "title": "Java", "hex": "E76F00", "group": "Languages" },
+  { "title": "Flipkart", "hex": "2874F0", "group": "Shops and payments" },
+  { "title": "LinkedIn", "hex": "0A66C2", "group": "Social and contact" },
+  { "title": "Microsoft Excel", "hex": "217346", "group": "Work and notes" },
+  { "title": "OpenAI", "hex": "412991", "group": "AI and data science" },
+  { "title": "Power BI", "hex": "F2C811", "group": "AI and data science" },
+  { "title": "Slack", "hex": "4A154B", "group": "Social and contact" },
+  { "title": "VS Code", "hex": "007ACC", "group": "Editors and terminals" },
+  { "title": "Windows", "hex": "0078D4", "group": "Systems and hardware" }
+]
